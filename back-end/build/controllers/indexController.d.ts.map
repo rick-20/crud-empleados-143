@@ -1,0 +1,1 @@
+{"version":3,"file":"indexController.d.ts","sourceRoot":"","sources":["../../src/controllers/indexController.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,OAAO,EAAU,QAAQ,EAAE,MAAM,SAAS,CAAC;AAEpD,cAAM,eAAe;IACV,MAAM,CAAC,GAAG,EAAC,OAAO,EAAE,GAAG,EAAC,QAAQ;CAG1C;AACD,eAAO,MAAM,eAAe,iBAAwB,CAAC"}
